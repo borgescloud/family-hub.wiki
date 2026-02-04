@@ -1,3 +1,10 @@
+# S. Cruz, 7 povos, aracaju, salvador e curitiba
+* Duracao - 13 minutos
+* sete povos - S.Cruz Sul - 1962
+* Santa Cruz do Sul - 1962
+* Aracaju - Salvador - 1963
+* Curitiba - Foz Iguacu - 1965
+
 
 # Almoco - Flamengo - 2014
 
