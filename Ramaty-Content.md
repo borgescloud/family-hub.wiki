@@ -1,3 +1,13 @@
+# Daniel e Lucas - Almoco Marco 2011
+
+# Viagem europa 1982 - Junior e papai
+* Viena
+* Atenas - Delfos
+* Roma
+* Espanha - Tanger
+* Portugal
+* Duracao 17 minutes
+
 # S. Cruz, 7 povos, aracaju, salvador e curitiba
 * Duracao - 13 minutos
 * sete povos - S.Cruz Sul - 1962
