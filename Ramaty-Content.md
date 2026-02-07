@@ -1,3 +1,14 @@
+# apto lagoa - potoca - etc
+* Escritorio
+* Barco
+* Apartamento da Lagoa
+
+# Gabriel Junior Papai em Marica - Setembro 2003
+
+# niver Juniro Timoteo 2004
+
+# niver Beto Fev 2000
+
 # Daniel e Lucas - Almoco Marco 2011
 
 # Viagem europa 1982 - Junior e papai
