@@ -1,3 +1,12 @@
+# Cozinha Timoteo / Aniversario do Beto em Marica 1992
+* Beto e Sandra cozinha timoteo
+* Junior escritorio, Sandra trabalhando
+* Marcelo Beto lavando loça e dormindo
+* Lavando carro
+* Marica churrasco
+* Pais da Claudia, Lucia
+* Jogo de futebol e volei
+
 # Alagoinhas 1996 e 1997
 * Abais - Mangue seco crisanto
 * Aniversario Mae
