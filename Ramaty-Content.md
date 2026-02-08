@@ -1,3 +1,10 @@
+# Alagoinhas 1996 e 1997
+* Abais - Mangue seco crisanto
+* Aniversario Mae
+* retratos pai, Fragamon e Alconor
+* Germania - S/B/J/AP/ITA
+* NY - M/B/S/CL/Totinha
+
 # Aniv Mae 1993
 * Carloman, Crisanto casa medico
 * Mequinho e Totinha
